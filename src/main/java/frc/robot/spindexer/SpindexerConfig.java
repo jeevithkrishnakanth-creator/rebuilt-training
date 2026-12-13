@@ -5,6 +5,7 @@ import com.ctre.phoenix6.signals.InvertedValue;
 import com.ctre.phoenix6.signals.NeutralModeValue;
 
 public class SpindexerConfig {
+    /** operational spindexer speed */
     public final double MOTOR_SPEED = 0.5;
 
     public static final TalonFXConfiguration motorConfig = new TalonFXConfiguration();
